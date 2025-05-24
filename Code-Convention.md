@@ -49,3 +49,8 @@ test/                       # 테스트 코드
 | boolean     | is/has/can prefix       | `isValid`, `canSave`   |
 
 ---
+
+본 프로젝트는 아래의 코드 스타일 가이드를 따릅니다:
+
+- [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
+- [airbnb-typescript ESLint config](https://github.com/iamturns/eslint-config-airbnb-typescript)
