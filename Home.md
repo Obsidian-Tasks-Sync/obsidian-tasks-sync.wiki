@@ -1,44 +1,54 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Obsidian Tasks Sync</h1>
-<h2>Home</h2>
-<p>Welcome to the official documentation for <strong>Obsidian Tasks Sync</strong>, a plugin that connects Obsidian's markdown-based task system with Google Tasks for seamless bi-directional synchronization.</p>
-<p>This plugin is designed for individuals who manage their tasks within Obsidian but want the mobility and cross-platform availability of Google Tasks. With extensibility in mind, it also lays the groundwork for integration with other platforms such as Microsoft To Do and Todoist.</p>
-<hr>
-<h2>What is Obsidian Tasks Sync?</h2>
-<p>Obsidian Tasks Sync enables you to:</p>
+<!--StartFragment--><html><head></head><body><h1>Home</h1>
+<p>Welcome to the official documentation for <strong>Obsidian Tasks Sync</strong>, a plugin that enables seamless integration between Obsidian’s markdown-based note-taking and external task management services.</p>
+<p>This plugin empowers users to:</p>
 <ul>
 <li>
-<p>Create and update tasks in markdown notes</p>
+<p>Manage tasks contextually inside markdown notes</p>
 </li>
 <li>
-<p>Automatically sync changes to Google Tasks</p>
+<p>Synchronize those tasks with external platforms such as Google Tasks</p>
 </li>
 <li>
-<p>Pull updates from Google Tasks into your Obsidian vault</p>
-</li>
-<li>
-<p>Maintain a unified task workflow across your devices and platforms</p>
+<p>Stay productive across devices without leaving the Obsidian environment</p>
 </li>
 </ul>
-<p>Whether you are a developer, researcher, or productivity enthusiast, this tool helps you stay organized without switching contexts.</p>
+<p>The initial version focuses on <strong>Google Tasks</strong>, but the plugin architecture is designed with extensibility in mind. Future support for services like <strong>Microsoft To Do</strong>, <strong>Todoist</strong>, and <strong>Notion</strong> is anticipated.</p>
+<hr>
+<h2>What is Obsidian Tasks Sync?</h2>
+<p>This plugin helps unify your note-based task management with external scheduling tools. Users can:</p>
+<ul>
+<li>
+<p>Create and update tasks directly in markdown files</p>
+</li>
+<li>
+<p>Push tasks to external platforms using Command Palette actions</p>
+</li>
+<li>
+<p>Sync remote changes back into Obsidian</p>
+</li>
+<li>
+<p>Maintain full context of a task in your notes while leveraging cross-device sync</p>
+</li>
+</ul>
 <hr>
 <h2>Key Features</h2>
 <ul>
 <li>
-<p>Bi-directional sync between Obsidian and Google Tasks</p>
+<p>Bi-directional sync between Obsidian and external task platforms</p>
 </li>
 <li>
-<p>Markdown-based task parsing and management</p>
+<p>Markdown-based task parsing and unique ID tracking</p>
 </li>
 <li>
-<p>Command Palette integration for easy task operations</p>
+<p>Command Palette integration for quick task commands</p>
 </li>
 <li>
-<p>OAuth2-based secure Google API access</p>
+<p>OAuth2 authentication per user</p>
 </li>
 <li>
-<p>Adapter-based architecture for future extensibility</p>
+<p>Adapter-based structure for multi-platform expansion</p>
 </li>
 </ul>
 <hr>
@@ -51,7 +61,7 @@
 <p><a href="https://github.com/hong-sile/obsidian-tasks-sync/wiki/Usage">Usage Guide</a></p>
 </li>
 <li>
-<p><a href="https://github.com/hong-sile/obsidian-tasks-sync/wiki/Development">Development</a></p>
+<p><a href="https://github.com/hong-sile/obsidian-tasks-sync/wiki/Development">Development Guide</a></p>
 </li>
 <li>
 <p><a href="https://github.com/hong-sile/obsidian-tasks-sync/wiki/Architecture">Architecture</a></p>
@@ -60,12 +70,18 @@
 <p><a href="https://github.com/hong-sile/obsidian-tasks-sync/wiki/Contributing">Contributing</a></p>
 </li>
 <li>
+<p><a href="https://github.com/hong-sile/obsidian-tasks-sync/wiki/Roadmap">Roadmap</a></p>
+</li>
+<li>
+<p><a href="https://github.com/hong-sile/obsidian-tasks-sync/wiki/External-References">External References</a></p>
+</li>
+<li>
 <p><a href="https://github.com/hong-sile/obsidian-tasks-sync">GitHub Repository</a></p>
 </li>
 </ul>
 <hr>
 <h2>Maintainers</h2>
-<p>This plugin was created and is maintained by a team of four:</p>
+<p>This plugin is developed and maintained by a team of four:</p>
 <ul>
 <li>
 <p>Project Lead</p>
@@ -74,10 +90,10 @@
 <p>Core Developer</p>
 </li>
 <li>
-<p>Documentation and QA</p>
+<p>Documentation &amp; QA</p>
 </li>
 <li>
-<p>CI/CD and Infrastructure</p>
+<p>CI/CD &amp; Infrastructure</p>
 </li>
 </ul>
 <hr>
@@ -96,38 +112,40 @@ Plugin Directory Registration | Planned
 
 
 <hr>
-<p>We welcome feedback and contributions — join us in improving productivity for Obsidian users everywhere!</p></body></html><!--EndFragment-->
+<p>We welcome your feedback and contributions. Let’s build a seamless productivity workflow together!</p></body></html><!--EndFragment-->
 </body>
-</html># Obsidian Tasks Sync
+</html># Home
 
-## Home
+Welcome to the official documentation for **Obsidian Tasks Sync**, a plugin that enables seamless integration between Obsidian’s markdown-based note-taking and external task management services.
 
-Welcome to the official documentation for **Obsidian Tasks Sync**, a plugin that connects Obsidian's markdown-based task system with Google Tasks for seamless bi-directional synchronization.
+This plugin empowers users to:
 
-This plugin is designed for individuals who manage their tasks within Obsidian but want the mobility and cross-platform availability of Google Tasks. With extensibility in mind, it also lays the groundwork for integration with other platforms such as Microsoft To Do and Todoist.
+* Manage tasks contextually inside markdown notes
+* Synchronize those tasks with external platforms such as Google Tasks
+* Stay productive across devices without leaving the Obsidian environment
+
+The initial version focuses on **Google Tasks**, but the plugin architecture is designed with extensibility in mind. Future support for services like **Microsoft To Do**, **Todoist**, and **Notion** is anticipated.
 
 ---
 
 ## What is Obsidian Tasks Sync?
 
-Obsidian Tasks Sync enables you to:
+This plugin helps unify your note-based task management with external scheduling tools. Users can:
 
-* Create and update tasks in markdown notes
-* Automatically sync changes to Google Tasks
-* Pull updates from Google Tasks into your Obsidian vault
-* Maintain a unified task workflow across your devices and platforms
-
-Whether you are a developer, researcher, or productivity enthusiast, this tool helps you stay organized without switching contexts.
+* Create and update tasks directly in markdown files
+* Push tasks to external platforms using Command Palette actions
+* Sync remote changes back into Obsidian
+* Maintain full context of a task in your notes while leveraging cross-device sync
 
 ---
 
 ## Key Features
 
-* Bi-directional sync between Obsidian and Google Tasks
-* Markdown-based task parsing and management
-* Command Palette integration for easy task operations
-* OAuth2-based secure Google API access
-* Adapter-based architecture for future extensibility
+* Bi-directional sync between Obsidian and external task platforms
+* Markdown-based task parsing and unique ID tracking
+* Command Palette integration for quick task commands
+* OAuth2 authentication per user
+* Adapter-based structure for multi-platform expansion
 
 ---
 
@@ -135,21 +153,23 @@ Whether you are a developer, researcher, or productivity enthusiast, this tool h
 
 * [[Installation](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Installation)](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Installation)
 * [[Usage Guide](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Usage)](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Usage)
-* [[Development](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Development)](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Development)
+* [[Development Guide](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Development)](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Development)
 * [[Architecture](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Architecture)](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Architecture)
 * [[Contributing](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Contributing)](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Contributing)
+* [[Roadmap](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Roadmap)](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Roadmap)
+* [[External References](https://github.com/hong-sile/obsidian-tasks-sync/wiki/External-References)](https://github.com/hong-sile/obsidian-tasks-sync/wiki/External-References)
 * [[GitHub Repository](https://github.com/hong-sile/obsidian-tasks-sync)](https://github.com/hong-sile/obsidian-tasks-sync)
 
 ---
 
 ## Maintainers
 
-This plugin was created and is maintained by a team of four:
+This plugin is developed and maintained by a team of four:
 
 * Project Lead
 * Core Developer
-* Documentation and QA
-* CI/CD and Infrastructure
+* Documentation & QA
+* CI/CD & Infrastructure
 
 ---
 
@@ -171,4 +191,4 @@ See the [[LICENSE](https://github.com/hong-sile/obsidian-tasks-sync/blob/main/LI
 
 ---
 
-We welcome feedback and contributions — join us in improving productivity for Obsidian users everywhere!
+We welcome your feedback and contributions. Let’s build a seamless productivity workflow together!
