@@ -6,7 +6,7 @@
 - [[Installation]]
 - [[Usage]]
 - [[FAQ]]
-- [[Using the Release in Your Obsidian Vault]]
+- [[Using the Release in Your Obsidian]]
 
 ## Development
 - [[Development Guide]]
