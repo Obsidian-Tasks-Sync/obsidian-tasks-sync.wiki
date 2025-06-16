@@ -4,10 +4,10 @@
 
 The architecture of Obsidian Tasks Sync is structured to achieve the following goals:
 
-* 🧩 **Decoupling** between Obsidian and external task platforms
-* 🔁 **Two-way synchronization** with minimal data loss
-* 🔒 **User-isolated authentication**
-* 📦 **Extensibility** to future providers (Microsoft To Do, Todoist, Notion)
+* Decoupling between Obsidian and external task platforms
+* Two-way synchronization with minimal data loss
+* User-isolated authentication
+* Extensibility to future providers (Microsoft To Do, Todoist, Notion)
 
 ---
 
@@ -17,114 +17,111 @@ The architecture of Obsidian Tasks Sync is structured to achieve the following g
 Obsidian (Markdown Vault)
      │
      ▼
-Plugin Core (plugin.ts)
+Plugin Core (main.ts)
      │
-     ├── Commands Layer (Command Palette Actions)
-     ├── Sync Service Layer (use cases)
-     ├── Adapter Interface (ITaskAdapter)
-     │       ├── GoogleTaskAdapter
-     │       └── [Future: TodoistAdapter, NotionAdapter...]
-     └── Infrastructure Layer
-             ├── Google API Client
-             └── Auth Handler (OAuth2)
+     ├── Views (UI components and setting tab)
+     ├── Models (task format, remote interface, storage)
+     ├── Repositories (file-based task persistence)
+     ├── Remote Integrations (per platform)
+     └── Libs (regex / utility functions)
 ```
 
 ---
 
 ## Key Modules
 
-### Plugin Entry: `plugin.ts`
+### Plugin Entry: `main.ts`
 
-* Registers commands
-* Hooks into lifecycle events of Obsidian
-* Injects dependencies into service layer
+* Entry point of the plugin
+* Registers commands and setting tab
+* Initializes remote platform integration and UI bindings
 
-### Commands: `src/commands/`
+### Views: `src/views/`
 
-* UI-driven actions triggered by Command Palette
-* Include logic like `TurnIntoGoogleTask`, `SyncFromRemote`
+* UI components shown in the Obsidian interface
 
-### Features & Sync Logic: `src/features/`
+  * `SettingTab.ts`: plugin configuration screen
+  * `SyncFromRemoteButton.ts`: dynamic sync button renderer
 
-* Core logic for transforming markdown to API format and back
-* Handles conflict resolution, deduplication, status tracking
+### Models: `src/models/`
 
-### Adapter Layer: `src/features/adapter.ts`
+* `Task.ts`: shared task structure
+* `PersistStorage.ts`: key-value configuration storage
+* `remote/`: remote interface and platform implementations
 
-* Exposes a common interface `ITaskAdapter`
-* Implements:
+```ts
+export interface Remote {
+  id: string;
+  settingTab: RemoteSettingPanel;
+  get(id: string): Promise<Task>;
+  update(id: string, from: Task): Promise<void>;
+  create(title: string, due?: string, args?: Record<string, string>): Promise<Task>;
+  authorize(): Promise<void>;
+  unauthorize(): Promise<void>;
+  checkIsAuthorized(): Promise<boolean>;
 
-  ```ts
-  export interface ITaskAdapter {
-    createTask(task: LocalTask): Promise<RemoteTask>
-    syncFromRemote(): Promise<LocalTask[]>
-    updateTask(taskId, updates): Promise<void>
-  }
-  ```
-* Enables plug-and-play support for other task platforms
+  init(): Promise<void>;
+  dispose?(): void;
+}
+```
 
-### GoogleTaskAdapter: `src/infrastructure/google/`
+### Repositories: `src/repositories/`
 
-* Implements `ITaskAdapter` for Google Tasks
-* Uses official `googleapis` client
+* `FileRepository.ts`: task storage handler using Obsidian files
+* Acts as a local state layer before/after syncing with remote
 
-### Auth Handler: `google-auth-library`
+### Remote Integrations: `src/models/remote/{platform}`
 
-* Handles OAuth2 client flow and token refresh
-* Each user registers their own credentials (privacy and quota management)
+* Each provider (e.g., `gtask`, `todoist`) implements the `Remote` interface
+* Also includes a platform-specific `RemoteSettingPanel`
+
+### Utility Libraries: `src/libs/`
+
+* `regexp.ts`: common regular expressions used for parsing markdown tasks
 
 ---
 
 ## Sync Strategy
 
-* Local tasks are identified using `gtask:` syntax in markdown
-* Remote tasks contain `notes` field with an embedded Obsidian link for back-reference
-* Conflict detection uses timestamp and completion status
-* All sync is **idempotent**: repeated actions do not cause duplication
+* Local tasks contain a suffix like `(gtask:abc123)` for ID tracking
+* Remote tasks may embed backlink or task hash in description or notes
+* Sync direction is both ways; conflict resolution based on timestamps
+* Sync operations are designed to be idempotent
 
 ---
 
 ## Extensibility
 
-To add support for another platform:
+To add a new task platform:
 
-1. Implement a new adapter that follows `ITaskAdapter`
-2. Configure API keys & auth flow
-3. Plug it into the service layer
-4. Optionally expose via new commands
-
-Example:
-
-```ts
-class MicrosoftToDoAdapter implements ITaskAdapter {
-  async createTask(...) { ... }
-  async syncFromRemote() { ... }
-}
-```
+1. Create a folder under `src/models/remote/{platform}`
+2. Implement the `Remote` interface
+3. Implement a `RemoteSettingPanel`
+4. Update `main.ts` to use your Remote
 
 ---
 
 ## Platform Independence
 
-* No Google-specific logic leaks into core features
-* Authentication and task operations abstracted
-* Plugin remains testable by mocking adapter interfaces
+* All platform logic isolated under `remote/`
+* UI and sync logic remain unaware of specific providers
+* Fully mockable for testing and future platform additions
 
 ---
 
 ## Known Constraints
 
-* Some limitations come from Google Tasks API (no subtasks)
-* Markdown parsing must follow strict format to work reliably
-* OAuth credential setup requires technical knowledge (documented in Installation)
+* No subtask nesting support from Google Tasks API
+* Sync relies on predictable markdown syntax
+* OAuth credentials must be manually configured by users
 
 ---
 
 ## Future Architecture Enhancements
 
-* Background sync daemon
-* Web dashboard for task inspection
-* Unified task schema mapping library
-* Platform capability detection (e.g., supports reminders or not)
+* Background sync scheduler
+* Centralized sync status dashboard
+* Unified task data abstraction layer
+* Capability-aware remote dispatching (e.g. reminder support)
 
 ---
