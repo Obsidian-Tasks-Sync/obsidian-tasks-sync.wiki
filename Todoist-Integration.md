@@ -16,7 +16,7 @@ This guide explains how to set up and use Todoist synchronization with Obsidian 
 3. Click on the **Integrations** tab from the left menu
 4. Access to find the **Developer** section
 5. Copy your Todoist **API token**
-   ![Get Todoist API Token](../images/todoist-api.png)
+![image](https://github.com/user-attachments/assets/6f4e9af9-f7de-4118-b738-ce9e1bf149c2)
 
 ### 2. Plugin Configuration
 
@@ -42,7 +42,7 @@ This guide explains how to set up and use Todoist synchronization with Obsidian 
 
 - **Obsidian → Todoist**: Changes sync automatically when you modify tasks
 - **Todoist → Obsidian**: Use the sync button to pull changes
-  ![Sync Example](../images/todoist-to-obsidian-sync.png)
+  ![image](https://github.com/user-attachments/assets/74a9eccd-7ef2-48c9-9c51-18cebc55c9ea)
 
 ## 🔍 Troubleshooting
 
