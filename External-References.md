@@ -27,6 +27,13 @@ This reference page is helpful for contributors and users who want to explore or
 
 ---
 
+## Todoist Integeration
+
+* **Todoist-api**
+  [https://github.com/Doist/todoist-api-typescript](https://github.com/Doist/todoist-api-typescript)
+
+---
+
 ## Development Tooling
 
 * **ESBuild** – JavaScript bundler used for plugin builds
