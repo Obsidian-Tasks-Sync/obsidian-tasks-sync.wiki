@@ -66,9 +66,9 @@ These commands are invoked by name or keybinding.
 
 ## Code Style & Linting
 
-* Linter: [[ESLint](https://github.com/eslint/eslint)](https://github.com/eslint/eslint)
-* Formatter: [[Prettier](https://github.com/prettier/prettier)](https://github.com/prettier/prettier)
-* Hook manager: [[Husky](https://github.com/typicode/husky)](https://github.com/typicode/husky)
+* Linter: [ESLint](https://github.com/eslint/eslint)](https://github.com/eslint/eslint)
+* Formatter: [Prettier](https://github.com/prettier/prettier)](https://github.com/prettier/prettier)
+* Hook manager: [Husky](https://github.com/typicode/husky)](https://github.com/typicode/husky)
 
 Run locally:
 
