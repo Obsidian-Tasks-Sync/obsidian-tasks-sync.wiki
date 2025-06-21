@@ -72,7 +72,7 @@ This page answers common questions related to installation, authentication, usag
 
 ### Q: Can I add a new task platform?
 
-**A:** Yes! See the [Platform Integrations](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Platform-Integrations) and [Contributing Guide](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Contributing) for implementation steps.
+**A:** Yes! See the [Platform Integrations](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Platform-Integrations) and [[Contributing Guide]] for implementation steps.
 
 ### Q: Where can I report bugs or request features?
 
