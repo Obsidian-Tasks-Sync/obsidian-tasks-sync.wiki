@@ -56,7 +56,7 @@ This page answers common questions related to installation, authentication, usag
 
 ### Q: Are tasks synced in real time?
 
-**A:** Not yet. You need to manually trigger sync from the Command Palette or use buttons like `Sync from Remote`. Background sync is planned.
+**A:** Yes, currently syncing every 60 seconds.
 
 ### Q: What happens if I delete a task in Obsidian or in Google/Todoist?
 
