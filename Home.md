@@ -86,8 +86,6 @@ See the [LICENSE](https://github.com/hong-sile/obsidian-tasks-sync/blob/main/LIC
 
 | Feature                       | Status      |
 | ----------------------------- | ----------- |
-| Background Sync               | In Progress |
-| Due Date Support              | Planned     |
 | Subtask Generation with AI    | Planned     |
 | Reminder Support in Obsidian  | Planned     |
 | Plugin Directory Registration | Planned     |
