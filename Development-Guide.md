@@ -14,10 +14,10 @@ The plugin is written in **TypeScript** and built with **ESBuild**, with testing
 obsidian-tasks-sync/
 ├── src/
 │   ├── commands/          # Command Palette functions
-│   ├── features/          # Feature modules (sync, adapter, etc.)
-│   ├── infrastructure/    # Google API integration, storage
 │   ├── models/            # Type definitions, data models
-│   ├── plugin.ts          # Plugin entry point
+│   ├── repositories/      # Task Model Store
+│   ├── libs/              # Library Methods
+│   ├── main.ts            # Plugin entry point
 ├── test/                  # Unit tests with mocks
 │   └── __mock__/obsidian.ts
 ├── .github/               # Issue and PR templates
