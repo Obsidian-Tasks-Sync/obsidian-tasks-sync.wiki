@@ -56,7 +56,7 @@ In Obsidian:
 
 ### Step 1: Create a Google Cloud Project
 
-1. Go to [[Google Workspace Console](https://developers.google.com/workspace/guides/create-project)](https://developers.google.com/workspace/guides/create-project)
+1. Go to [Google Workspace Console](https://developers.google.com/workspace/guides/create-project)
 2. Click “Create Project”
 3. Set user type to **External** on the OAuth consent screen
 4. Add your Gmail account as a **test user**
