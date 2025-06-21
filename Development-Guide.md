@@ -66,9 +66,9 @@ These commands are invoked by name or keybinding.
 
 ## Code Style & Linting
 
-* Linter: [ESLint](https://github.com/eslint/eslint)](https://github.com/eslint/eslint)
-* Formatter: [Prettier](https://github.com/prettier/prettier)](https://github.com/prettier/prettier)
-* Hook manager: [Husky](https://github.com/typicode/husky)](https://github.com/typicode/husky)
+* Linter: [ESLint](https://github.com/eslint/eslint)
+* Formatter: [Prettier](https://github.com/prettier/prettier)
+* Hook manager: [Husky](https://github.com/typicode/husky)
 
 Run locally:
 
@@ -83,7 +83,7 @@ Pre-commit hooks ensure consistent formatting and error prevention.
 
 ## Testing
 
-We use [[Vitest](https://vitest.dev/)](https://vitest.dev/) for fast, Vite-native unit testing.
+We use [Vitest](https://vitest.dev/) for fast, Vite-native unit testing.
 
 ### Mocking Obsidian
 
@@ -142,4 +142,4 @@ To contribute:
 4. Run tests & lint
 5. Open a Pull Request with description and link to relevant issue
 
-See [[Contributing Guide](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Contributing)](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Contributing) for more.
+See [Contributing Guide](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Contributing) for more.
