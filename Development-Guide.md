@@ -142,4 +142,4 @@ To contribute:
 4. Run tests & lint
 5. Open a Pull Request with description and link to relevant issue
 
-See [Contributing Guide](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Contributing) for more.
+See [[Contributing Guide]] for more.
