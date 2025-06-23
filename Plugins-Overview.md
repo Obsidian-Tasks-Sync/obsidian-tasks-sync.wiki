@@ -51,7 +51,7 @@ plugin.addCommand({
 });
 ```
 
-See [Development Guide](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Development) for details.
+See [[Development Guide]] for details.
 
 ---
 
