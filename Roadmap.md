@@ -83,6 +83,8 @@ The roadmap is divided into:
 | Command Palette actions                 | ✅ Completed | Includes "Turn into Google Task"        |
 | Initial plugin settings UI              | ✅ Completed | ID/Secret input, sync trigger           |
 | Linear-based Agile development tracking | ✅ Completed | Used for sprint management              |
+| Auto background sync (Google → Obsidian) | ✅ Completed     | Without needing button click    |
+| Due date field sync                      | ✅ Completed     | Google ↔ Markdown mapping       |
 
 ---
 
@@ -90,8 +92,6 @@ The roadmap is divided into:
 
 | Feature                                  | Priority | Notes                           |
 | ---------------------------------------- | -------- | ------------------------------- |
-| Auto background sync (Google → Obsidian) | High     | Without needing button click    |
-| Due date field sync                      | High     | Google ↔ Markdown mapping       |
 | Obsidian → Subtask tree via AI           | Medium   | GPT or local model expansion    |
 | Reminder support from Google Task        | Medium   | Notification or Obsidian banner |
 | Obsidian plugin directory registration   | Medium   | Add to community plugin list    |
