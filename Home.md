@@ -43,7 +43,7 @@ This plugin helps unify your note-based task management with external scheduling
 
 ### Development
 
-* [Development Guide](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Development)
+* [[Development Guide]]
 * [Architecture](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Architecture)
 * [[Contributing Guide]]
 * [Roadmap](https://github.com/hong-sile/obsidian-tasks-sync/wiki/Roadmap)
